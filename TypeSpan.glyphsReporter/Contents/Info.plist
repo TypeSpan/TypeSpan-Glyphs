@@ -1,35 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
-    <dict>
-        <key>CFBundleDevelopmentRegion</key>
-        <string>en</string>
-        <key>CFBundleExecutable</key>
-        <string>plugin</string>
-        <key>CFBundleIdentifier</key>
-        <string>com.typespan.glyphs</string>
-        <key>CFBundleInfoDictionaryVersion</key>
-        <string>6.0</string>
-        <key>CFBundleName</key>
-        <string>TypeSpan</string>
-        <key>CFBundleShortVersionString</key>
-        <string>2.0.2</string>
-        <key>CFBundleVersion</key>
-        <string>2.0.2</string>
-        <key>UpdateFeedURL</key>
-        <string>
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>plugin</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.typespan.glyphs</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>TypeSpan</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>3.0.0</string>
+	<key>UpdateFeedURL</key>
+	<string>
             https://raw.githubusercontent.com/TypeSpan/TypeSpan-Glyphs/main/TypeSpan.glyphsReporter/Contents/Info.plist</string>
-        <key>productPageURL</key>
-        <string>https://github.com/TypeSpan/TypeSpan-Glyphs</string>
-        <key>productReleaseNotes</key>
-        <string>New fonts use External storage by default. Existing fonts with TypeSpan data keep using Legacy storage.</string>
-        <key>NSHumanReadableCopyright</key>
-        <string>Copyright, TypeSpan, 2026</string>
-        <key>NSPrincipalClass</key>
-        <string>TypeSpan</string>
-        <key>PyMainFileNames</key>
-        <array>
-            <string>plugin.py</string>
-        </array>
-    </dict>
+	<key>productPageURL</key>
+	<string>https://github.com/TypeSpan/TypeSpan-Glyphs</string>
+	<key>productReleaseNotes</key>
+	<string>Architecture update and multilingual support.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright, TypeSpan, 2026</string>
+	<key>NSPrincipalClass</key>
+	<string>TypeSpan</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>cs</string>
+		<string>de</string>
+		<string>en</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>it</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>pt</string>
+		<string>ru</string>
+		<string>tr</string>
+		<string>zh-Hans</string>
+		<string>zh-Hant</string>
+	</array>
+</dict>
 </plist>

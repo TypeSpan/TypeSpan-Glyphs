@@ -1,49 +1,35 @@
-<div align="center">
-
 # TypeSpan
 
-[Official website](https://typespan.com) · [Guide](https://typespan.com/guide)
+Automatic time tracking for font designers using Glyphs 3 and 4.
 
-Time tracking and local reports for [Glyphs 3 and 4](https://glyphsapp.com/).
-
-![TypeSpan timer in the Glyphs Edit view](images/cover.png)
-
-</div>
-
-TypeSpan records the time you spend on each glyph and master. Its report opens in your browser from a server on your Mac. A device on the same local network can also open the full report link while Glyphs is running. Keep that link private. Reports are not uploaded to TypeSpan.
+![TypeSpan](images/cover.png)
 
 ## Install
 
-1. In Glyphs, open **Window > Plugin Manager**.
-2. Under **Modules**, install **Python** and **Vanilla**.
-3. Under **Plugins**, find **TypeSpan** and click **Install**.
-4. Fully quit and reopen Glyphs.
+1. Open **Window > Plugin Manager** in Glyphs.
+2. Search for **TypeSpan** and click **Install**.
+3. Restart Glyphs and enable **View > Show TypeSpan**.
 
-You can also download `TypeSpan.glyphsReporter` from this repository and double-click it to install, then restart Glyphs.
+TypeSpan 3.0.0 supports Apple Silicon and Intel Macs running macOS 11 or later, with a compatible version of Glyphs 3 or 4. The plugin runs natively and requires no additional modules.
 
-## Track time
+## Track and review your work
 
-In the Glyphs **View** menu, enable **Show TypeSpan**. Open a glyph in Edit view to see its timer. Tracking pauses when Glyphs is in the background or you pause it from the context menu.
+TypeSpan records time by glyph and master. Open **TypeSpan Preferences** from the Window menu to adjust tracking, display, storage and your account. Choose **File > Export TypeSpan Report** to view your report in a browser.
 
-Open **Window > TypeSpan Preferences** to adjust the timer and data storage. New fonts use the default storage mode shown there. Fonts with existing TypeSpan data continue using Legacy storage unless you choose to migrate them.
+Reports stay on your Mac and work offline. While Glyphs is running, devices on the same local network can open the full report link. If macOS asks whether Glyphs may accept incoming connections, allow it to use this feature. Exporting a report does not upload font or tracking data to TypeSpan.
 
-- **Legacy:** Time records are stored in the Glyphs file.
-- **External:** Time records are stored in a private JSON log on this Mac. The Glyphs file keeps one stable log ID, so routine tracking does not add Git changes. The local log is not shared automatically with collaborators and needs its own backup.
+New fonts store detailed tracking records in a local JSON log. Fonts with existing embedded records keep their existing storage mode. Storage and migration options are available in **Preferences > Data**.
 
-Changing an existing font from Legacy to External asks for confirmation and creates backups before moving its tracking records.
-
-## Open a report
-
-Choose **File > Export TypeSpan Report**. TypeSpan opens the complete report immediately in your browser. Keep Glyphs running while you view it. You can download a JSON snapshot from the report page. Hosted report sharing is no longer available.
+The plugin follows the Glyphs interface language: English, Czech, German, Spanish, French, Italian, Japanese, Korean, Portuguese, Russian, Turkish, Simplified Chinese and Traditional Chinese.
 
 ## Plans
 
-Hobby includes 1,000 minutes of tracking per font. Pro removes that limit and includes priority support. Manage your subscription and API key at [typespan.com/account](https://typespan.com/account).
+The free Hobby plan includes 1,000 minutes of tracking per font file and local reports. Pro removes the tracking limit and includes priority support. Add your API key in **Preferences > Status** to activate Pro.
+
+[Website and plans](https://typespan.com/) · [Account](https://typespan.com/account) · [Guide](https://typespan.com/guide) · [Changelog](CHANGELOG.md)
 
 ## Support
 
-- [Guide](https://typespan.com/guide)
-- [FAQ](https://typespan.com/faq)
-- [Email](mailto:hello@typespan.com)
+Contact [hello@typespan.com](mailto:hello@typespan.com) or [report an issue](https://github.com/TypeSpan/TypeSpan-Glyphs/issues). Include your macOS version, Glyphs version and Mac processor.
 
-Copyright (c) 2026 TypeSpan. All rights reserved.
+This repository distributes the compiled plugin. TypeSpan is proprietary software; see [LICENSE](LICENSE).

@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.0.0] - 2026-12-13
+
+Architecture update and multilingual support.
+
 ## [2.0.2] - 2026-10-30
 
 New fonts use External storage by default. Fonts with existing TypeSpan data keep using Legacy storage.
