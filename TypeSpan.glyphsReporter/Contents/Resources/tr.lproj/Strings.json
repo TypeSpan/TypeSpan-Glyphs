@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "TypeSpan Raporunu Dışa Aktar",
   "plugin.menu.export_error": "Dışa Aktarma Hatası",
   "plugin.menu.export_error.message": "Yerel rapor açılırken bir hata oluştu.\nAyrıntılar için Makro Paneli’ne bakın.",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan, Glyphs 3 veya üstünü gerektirir. Glyphs %d kullanıyorsunuz.",
   "tab.status": "Durum",
   "tab.layout": "Görünüm",

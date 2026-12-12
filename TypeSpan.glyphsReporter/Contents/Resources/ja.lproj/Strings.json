@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "TypeSpan レポートを書き出す",
   "plugin.menu.export_error": "書き出しエラー",
   "plugin.menu.export_error.message": "ローカルレポートを開く際にエラーが発生しました。\n詳細はマクロパネルをご確認ください。",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan には Glyphs 3 以降が必要です。現在のバージョンは Glyphs %d です。",
   "tab.status": "ステータス",
   "tab.layout": "表示",

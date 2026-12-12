@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "导出 TypeSpan 报表",
   "plugin.menu.export_error": "导出错误",
   "plugin.menu.export_error.message": "打开本地报表时出错。\n请查看宏面板了解详情。",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan 需要 Glyphs 3 或更新版本。你当前使用的是 Glyphs %d。",
   "tab.status": "状态",
   "tab.layout": "显示",

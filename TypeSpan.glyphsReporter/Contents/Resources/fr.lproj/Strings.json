@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "Exporter le rapport TypeSpan",
   "plugin.menu.export_error": "Erreur d’exportation",
   "plugin.menu.export_error.message": "Une erreur est survenue à l’ouverture du rapport local.\nConsultez le panneau Macro pour en savoir plus.",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan nécessite Glyphs 3 ou une version ultérieure. Vous utilisez Glyphs %d.",
   "tab.status": "État",
   "tab.layout": "Affichage",

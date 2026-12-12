@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "Экспортировать отчёт TypeSpan",
   "plugin.menu.export_error": "Ошибка экспорта",
   "plugin.menu.export_error.message": "Не удалось открыть локальный отчёт.\nПодробности см. в панели макросов.",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "Для TypeSpan требуется Glyphs 3 или новее. Вы используете Glyphs %d.",
   "tab.status": "Статус",
   "tab.layout": "Отображение",

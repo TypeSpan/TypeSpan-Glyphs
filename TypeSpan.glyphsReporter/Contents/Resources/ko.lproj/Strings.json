@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "TypeSpan 보고서 내보내기",
   "plugin.menu.export_error": "내보내기 오류",
   "plugin.menu.export_error.message": "로컬 보고서를 여는 중 오류가 발생했습니다.\n자세한 내용은 매크로 패널을 확인하세요.",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan은 Glyphs 3 이상이 필요합니다. 현재 사용 중인 버전은 Glyphs %d입니다.",
   "tab.status": "상태",
   "tab.layout": "표시",

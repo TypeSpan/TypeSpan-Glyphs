@@ -5,7 +5,7 @@
   "plugin.menu.export_report": "Exportovat přehled TypeSpan",
   "plugin.menu.export_error": "Chyba exportu",
   "plugin.menu.export_error.message": "Při otevírání místního přehledu došlo k chybě.\nPodrobnosti najdete v panelu maker.",
-  "plugin.version": "TypeSpan v3.0.0",
+  "plugin.version": "TypeSpan v3.0.1",
   "plugin.glyphs3_only": "TypeSpan vyžaduje Glyphs 3 nebo novější. Používáte Glyphs %d.",
   "tab.status": "Stav",
   "tab.layout": "Zobrazení",

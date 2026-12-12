@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.0.1] - 2026-12-13
+
+Restore idle-time tracking behavior.
+
 ## [3.0.0] - 2026-12-13
 
 Architecture update and multilingual support.
