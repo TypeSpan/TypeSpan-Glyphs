@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.2] - 2026-12-13
+
+- Add Intel Mac support alongside Apple Silicon.
+- Support 13 interface languages.
+
 ## [3.0.1] - 2026-12-13
 
 Restore idle-time tracking behavior.

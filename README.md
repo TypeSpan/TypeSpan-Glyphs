@@ -10,7 +10,9 @@ Automatic time tracking for font designers using Glyphs 3 and 4.
 2. Search for **TypeSpan** and click **Install**.
 3. Restart Glyphs and enable **View > Show TypeSpan**.
 
-TypeSpan 3.0.1 supports Apple Silicon and Intel Macs running macOS 11 or later, with a compatible version of Glyphs 3 or 4. The plugin runs natively and requires no additional modules.
+Supports Intel and Apple Silicon Macs running macOS 11 or later.
+
+TypeSpan 3.0.2 uses Python. Install the Python and Vanilla modules from the Glyphs Plugin Manager before enabling TypeSpan.
 
 ## Track and review your work
 
